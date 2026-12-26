@@ -1,6 +1,6 @@
 # Site Planning
 
-Chooses where and when to build LTE network sites by weighing radio interference against financial return. This is the fuller version of the approach in `tower_selection`, with county segments and more than one site type.
+Chooses where and when to build LTE network sites by weighing radio interference against financial return. This is the fuller version of the approach in [tower_selection](https://github.com/mdnorris/tower_selection), with county segments and more than one site type.
 
 ## How it works
 
@@ -18,6 +18,8 @@ Chooses where and when to build LTE network sites by weighing radio interference
 | `site_selection.py` | Site selection for one county segment |
 | `seg_merge.py`, `segment_merge.py` | Combine segments and calculate the final NPV |
 | `rf_training.py` | Simplified version with generic column names |
+
+Earlier development versions are in [RF_Analysis](https://github.com/mdnorris/RF_Analysis).
 
 ## Status
 

@@ -1,4 +1,3 @@
-import smtplib
 import timeit
 import numpy as np
 import pandas as pd
@@ -1351,13 +1350,6 @@ print((end_time - init_time) / site_number)
 
 selected.to_csv("selected.csv", index=False)
 
-content = "test"
-mail = smtplib.SMTP("smtp.gmail.com", 587)
-mail.ehlo()
-mail.starttls()
-mail.login("notifications@example.com", "REDACTED")
-mail.sendmail("notifications@example.com", "matthew@mdnorris.com", content)
-mail.close()
 
 # coverage run rf_training.py test.py
 # coverage xml --include="rf_training.py" -o cobertura.xml

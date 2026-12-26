@@ -1,6 +1,5 @@
 # note that including negative npv involves threshold and bld functions
 
-import smtplib
 import timeit
 import datetime
 import numpy as np
@@ -2199,13 +2198,6 @@ print(selected["sinr_new"].mean())
 
 selected.to_csv(seg_csv)
 
-content = county_seg
-mail = smtplib.SMTP("smtp.gmail.com", 587)
-mail.ehlo()
-mail.starttls()
-mail.login("notifications@example.com", "REDACTED")
-mail.sendmail("notifications@example.com", "matthew@mdnorris.com", content)
-mail.close()
 
 # coverage run site_selection.py test.py
 # coverage xml --include="site_selection.py" -o cobertura.xml
